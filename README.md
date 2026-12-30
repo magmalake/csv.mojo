@@ -1,10 +1,8 @@
 # csv.mojo
 
-[![mojoshelf](https://mojoshelf.org/badge/csv.svg)](https://mojoshelf.org/tins/csv) [![mojo nightly](https://mojoshelf.org/badge/csv/nightly.svg)](https://mojoshelf.org/tins/csv)
+[![Mojo Forge](https://img.shields.io/badge/Mojo_Forge-csv-0ea5e9)](https://prefix.dev/channels/mojo-forge/packages/csv) [![CI](https://github.com/magmalake/csv.mojo/actions/workflows/ci.yml/badge.svg)](https://github.com/magmalake/csv.mojo/actions/workflows/ci.yml)
 
-> 💬 **Community:** questions, ideas, and show-and-tell live in [GitHub Discussions](https://github.com/millfolio/millfolio/discussions).
-
-> Part of [**millfolio**](https://millfolio.app) — local-first AI on Apple Silicon.
+Part of [**magmalake**](https://magmalake.org) — data lake building blocks in Mojo.
 
 A small, from-scratch **RFC-4180 CSV parser** in Mojo. One UTF-8-safe state
 machine over codepoints — no dependencies.
@@ -31,20 +29,16 @@ def main() raises:
         ...
 ```
 
-Consume it like the other millfolio Mojo libs — `-I ../csv.mojo/src` (no FFI, no
-link flags).
+From a checkout, build with `-I ../csv.mojo/src` (no FFI, no link flags).
 
-## Install as a mojoshelf tin
+## Install
 
-Published on [mojoshelf](https://mojoshelf.org/tins/csv) as `csv`:
+From [Mojo Forge](https://forge.mojolang.org), in a pixi project:
 
 ```sh
-pixi shelf add csv     # pixi mode (git source dependency)
-shelf add csv          # or as a git submodule
+pixi workspace channel add https://conda.modular.com/max https://forge.mojolang.org
+pixi add "mojo==1.3.0" "https://forge.mojolang.org::csv"
 ```
-
-Maintainers release new versions with `shelf publish` from the repo root
-(see [getting started](https://mojoshelf.org/getting-started)).
 
 ## API
 
